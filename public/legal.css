@@ -1,0 +1,13 @@
+
+:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;color:#e8eef8;background:#0b1220;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0;min-width:320px;background:radial-gradient(circle at 15% 0%,#1a3150 0,#0b1220 42%)}
+.legal-page{max-width:900px;margin:0 auto;padding:28px 22px 60px;color:#e8eef8;line-height:1.7}
+.legal-top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:28px}
+.legal-top a,.legal-page a{color:#69dba7;text-decoration:none}.legal-top a:hover,.legal-page a:hover{text-decoration:underline}
+.legal-page h1{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:18px 0 8px}
+.legal-page h2{font-size:21px;margin:30px 0 8px;color:#f3f7ff}
+.legal-page p,.legal-page li{color:#b8c5d8}
+.legal-note{padding:14px 16px;border:1px solid #52613b;background:#252d20;border-radius:12px;color:#e6dcae;margin:18px 0}
+.legal-footer{border-top:1px solid #26364d;margin-top:36px;padding-top:18px;color:#9eacc1;font-size:13px}
+.eyebrow{font-size:11px;letter-spacing:2px;color:#5ce0a6}
+@media(max-width:600px){.legal-page{padding:20px 16px 42px}.legal-page h2{font-size:19px}}
